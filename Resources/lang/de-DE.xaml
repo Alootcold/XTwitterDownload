@@ -1,0 +1,13 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:system="using:System">
+
+    <system:String x:Key="AppName">ContentSaver</system:String>
+    <system:String x:Key="HomePage">Startseite</system:String>
+    <system:String x:Key="HistoryPage">Verlauf</system:String>
+    <system:String x:Key="SettingsPage">Einstellungen</system:String>
+    <system:String x:Key="AboutPage">Über</system:String>
+    <system:String x:Key="AboutPage_Description">Videos und Bilder sicher und schön von Social-Media-Plattformen herunterladen</system:String>
+
+</ResourceDictionary>

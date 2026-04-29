@@ -1,0 +1,13 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:system="using:System">
+
+    <system:String x:Key="AppName">ContentSaver</system:String>
+    <system:String x:Key="HomePage">主頁</system:String>
+    <system:String x:Key="HistoryPage">下載歷史</system:String>
+    <system:String x:Key="SettingsPage">設定</system:String>
+    <system:String x:Key="AboutPage">關於</system:String>
+    <system:String x:Key="AboutPage_Description">安全、美觀地下載社交媒體平台的視頻與圖片內容</system:String>
+
+</ResourceDictionary>

@@ -1,0 +1,13 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:system="using:System">
+
+    <system:String x:Key="AppName">ContentSaver</system:String>
+    <system:String x:Key="HomePage">Главная</system:String>
+    <system:String x:Key="HistoryPage">История</system:String>
+    <system:String x:Key="SettingsPage">Настройки</system:String>
+    <system:String x:Key="AboutPage">О приложении</system:String>
+    <system:String x:Key="AboutPage_Description">Безопасно и красиво скачивайте видео и изображения с платформ социальных сетей</system:String>
+
+</ResourceDictionary>

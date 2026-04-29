@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "XTwitterDownload (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "XTwitterDownload (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
